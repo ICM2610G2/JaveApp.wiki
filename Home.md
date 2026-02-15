@@ -1,1 +1,3 @@
-Welcome to the JaveApp wiki!
+Bienvenidos a JaveApp 
+¿Que es JaveApp? JaveApp es una red social pensada para estudiantes universitarios de distintas carreras y universidades donde pueden crear publicaciones interactivas sobre temas académicos, anécdotas divertidas, también interactuar con otras personas enviando mensajes privados o en grupos de apoyo o de estudios para proyectos colaborativos, apoyo para materias o bienestar emocional. Además incluye funciones como GPS para facilitar traslados que sean eficientes y seguros, también incluye ubicación en tiempo real, por otra parte va a tener un widget que muestra la temperatura actual en tiempo real para que así puedas planificar actividades al aire libre.
+Está app esta diseñada para potenciar tu experiencia universitaria y social.
