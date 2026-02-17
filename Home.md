@@ -24,6 +24,9 @@
  ### Recomendaciones
 <img width="700" height="700" alt="4" src="https://github.com/user-attachments/assets/dc56821b-619a-4a91-8396-c0933857dfe6" />
 
+ ### Perfil
+<img width="700" height="700" alt="9" src="https://github.com/user-attachments/assets/abc9d23c-a487-407d-982c-9210eec45b54" />
+
  ### Chats
 <img width="700" height="700" alt="5" src="https://github.com/user-attachments/assets/a9532cd1-5213-4e55-b888-7c54fbf44fc3" />
 
