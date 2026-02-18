@@ -1,6 +1,9 @@
 **Integrantes del grupo Cinco:**
 
-![alt](https://cdn-icons-png.flaticon.com/256/21/21294.png) (Poner link de su foto) Persona 1 - Mini biografía 
+![alt](https://cdn-icons-png.f
+![WhatsApp Image 2026-02-17 at 8 30 01 PM](https://github.com/user-attachments/assets/1d512e64-cfe8-424b-9091-2bacd8cf6455)
+laticon.com/256/21/21294.png) (Poner link de su foto) Persona 1 - Mini biografía 
+Harold Alejandro Vargas Martínez, tengo 20 años estudio ingeniería de sistemas, me gusta mucho el desarrollo de software, la cultura de ingeniería de DevOps, me gustan mucho los deportes y la música y me gusta mucho aprender cosas nuevas que puedan sumar a mi carrera.
 
 ![alt](https://cdn-icons-png.flaticon.com/256/21/21294.png) (Poner link de su foto) Persona 2 - Mini biografía 
 
