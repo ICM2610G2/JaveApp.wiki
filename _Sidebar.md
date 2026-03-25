@@ -12,6 +12,4 @@ Harold Alejandro Vargas Martínez, tengo 20 años estudio ingeniería de sistema
 ![WhatsApp Image 2026-02-16 at 10 20 43 PM](https://github.com/user-attachments/assets/cb73127e-adb2-40ee-88b0-51815fda5531)
  Nicolas Perdigon  Tengo 21 años, estudio sistemas, no me gusta mucho programar pero me gusta mucho la ciberseguridad, me gusta mucho el arte en cualquiera de sus formas, me gusta salir a pasar el tiempo a cualquier parque, me gusta aprender cosas nuevas y crecer en distintos aspectos
 
-![imagen_9837342 png](https://github.com/user-attachments/assets/94fed4bb-ada9-46f9-b8c5-f027bf40a9ee) Dana Trujillo - Tengo 19 años y estudio Ingeniería de Sistemas. Me interesa la tecnología, especialmente el desarrollo de software y la creación de soluciones que puedan generar un impacto positivo. Me gusta seguir aprendiendo y fortalecer mis habilidades dentro de mi carrera.
-
 ![IMG_20240612_003528_499](https://github.com/user-attachments/assets/2d35130d-4ce1-46d6-898c-bc9858ab0017) Marcelo Zeballos - Tengo 22 años y estudio Ingeniería de Sistemas en la UCB, actualmente en doble titulación con la PUJ. Me interesa la tecnología, el desarrollo de software y seguir creciendo aprendiendo cosas nuevas de la carrera.
